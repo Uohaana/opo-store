@@ -10,7 +10,7 @@ I used basic frontend skills and languages (html,css,js,etc..).
 You can just browse the web site or scince this is a good example to start coding with you can dive head first in to it to make it your own!!!
 
 ## visual 
-<img width="960" height="240" alt="Milk Snake(1)" src="github.com/Uohaana/opo-store/blob/main/assets/logo.png" />
+<img width="128" height="128" alt="the logo" src="github.com/Uohaana/opo-store/blob/main/assets/logo.png" />
 the site is minmal and premuim and the main colors are black and white
 ## THe pages of the site
 - The home page
