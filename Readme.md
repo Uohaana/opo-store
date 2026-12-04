@@ -1,0 +1,30 @@
+# opo fitness store 
+<img width="128" height="128" alt="logo" src="https://github.com/user-attachments/assets/bda12965-64cd-4be4-b536-6d5c1d16c9a4" />
+
+## What is this website
+This is a demo site of a  local fitness store called opo.
+
+## How did I make this site 
+I used basic frontend skills and languages (html,css,js,etc..).
+
+## What can you use it for 
+You can just browse the web site or scince this is a good example to start coding with you can dive head first in to it to make it your own!!!
+
+## visual 
+
+the site is minmal and premuim and the main colors are black and white
+## THe pages of the site
+- The home page
+- the shop page
+
+-contact us page
+-the blog page
+-your cart page
+-checkout page 
+
+
+## Found a bug ?
+if you find a bug , you can contact me on yohananashaat@gmail.com
+
+## warnning
+this is _**NOT**_ a real commercial working webstore it is just a demo to demonstrate my work.
