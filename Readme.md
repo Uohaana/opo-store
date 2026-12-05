@@ -1,17 +1,18 @@
 # opo fitness store 
 <img width="128" height="128" alt="logo" src="https://github.com/user-attachments/assets/bda12965-64cd-4be4-b536-6d5c1d16c9a4" />
 
-## What is this website
+## What is this website ?
 This is a demo site of a  local fitness store called opo.
 
-## How did I make this site 
+## How did I make this site ?
 I used basic frontend skills and languages (html,css,js,etc..).
 
-## What can you use it for 
+## What can you use it for ?
 You can just browse the web site or scince this is a good example to start coding with you can dive head first in to it to make it your own!!!
 
 ## visuals 
-<img width="960" height="720" alt="logo" src="github.com/Uohaana/opo-store/blob/main/assets/hero-preview.png" />
+<img width="960" height="720" alt="logo" src="github.com/Uohaana/opo-store/blob/main/assets/hero-preview.png"/>
+
 the site is minmal,premuim and greek methology influenced style and the main colors are black (#000000), white (#FFFFFF),Eerie Black(#1a1a1a), dark charcoal gray(#222),dark teal(#088178) and very pale lavender (#E3E6F3).
 
 ## THe pages of the site
