@@ -1,5 +1,5 @@
 # opo fitness store 
-<img width="128" height="128" alt="logo" src="https://github.com/user-attachments/assets/bda12965-64cd-4be4-b536-6d5c1d16c9a4" />
+<img width="256" height="256" alt="logo" src="https://github.com/user-attachments/assets/bda12965-64cd-4be4-b536-6d5c1d16c9a4" />
 
 ## What is this website
 This is a demo site of a  local fitness store called opo.
@@ -15,9 +15,9 @@ You can just browse the web site or scince this is a good example to start codin
 the site is minmal,premuim and greek methology influenced style and the main colors are black (#000000), white (#FFFFFF),Eerie Black(#1a1a1a), dark charcoal gray(#222),dark teal(#088178) and very pale lavender (#E3E6F3).
 
 ## THe pages of the site
+
 - The home page
 - the shop page
-
 -contact us page
 -the blog page
 -your cart page
