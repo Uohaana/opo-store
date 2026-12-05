@@ -11,7 +11,7 @@ I used basic frontend skills and languages (html,css,js,etc..).
 You can just browse the web site or scince this is a good example to start coding with you can dive head first in to it to make it your own!!!
 
 ## visual 
-<img width="128" height="128" alt="logo" src="https://github.com/Uohaana/opo-store/blob/main/assets/hero.png" />
+<img width="960" height="720" alt="logo" src="https://github.com/Uohaana/opo-store/blob/main/assets/hero.png" />
 the site is minmal,premuim and greek methology influenced style and the main colors are black (#000000), white (#FFFFFF),Eerie Black(#1a1a1a), dark charcoal gray(#222),dark teal(#088178) and very pale lavender (#E3E6F3).
 
 ## THe pages of the site
