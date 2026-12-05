@@ -1,5 +1,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
+@font-face {
+    font-family: 'Greek font';
+    src: url('assets/greek-freak.regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {   
+    font-family: 'geek font';
+    src: url('assets/geek.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'cesar font';
+    src: url('assets/ZuneroClub-Oblique.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;}
 * {
     margin: 0;
     padding: 0;
@@ -44,6 +61,7 @@ p {
 
 body {
     width: 100%;
+    background-color: #E3E6F3;
 }
 
 .logo {
@@ -112,7 +130,12 @@ body {
     align-items: flex-start;
     justify-content: center;
     background-color: #E3E6F3;
+    border-bottom: 20px solid #222;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
 }
+
+
 
 #hero h4 {
     font-size: 20px;
@@ -148,21 +171,89 @@ body {
     cursor: pointer;
     font-size: 16px;
 }
-@font-face {
-    font-family: 'Greek font';
-    src: url('assets/greek-freak.regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+
+#feature-section {
+    align-items: center;
+    justify-content: center;
+    TEXT-ALIGN: center;
 }
-@font-face {   
-    font-family: 'geek font';
-    src: url('assets/geek.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+
+#feature-section h1 {
+    font-size: 40px;
+    color: #222;
+    font-family: 'greek font';
+    font-weight: 700;
+    padding-bottom: 15px;
 }
-@font-face {
+
+#feature-header  {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+#feature-header h1 {
+    font-size: 56px;
+    color: #1a1a1a;
+    font-weight: 600;
+    padding-bottom: 15px;
+    font-family: 'greek font';
+}
+
+#feature {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 80px;
+}
+
+#feature h1 {
+    font-size: 40px;
+    color: #1a1a1a;
     font-family: 'cesar font';
-    src: url('assets/ZuneroClub-Oblique.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+    font-weight: 700;
+    padding-bottom: 15px;
+}
+
+#feature .fe-box {
+    width: 480px;
+    Height: 450PX;
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 0 5px 15px rgb(0 0 0 / 0.06);
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    background-image: url('assets/big full column.png');
+    background-size: 450px 450px ;
+    background-position: center;
+    background-repeat: no-repeat;
+    border:#1a1a1a 2px solid;
+    border-radius: 10px;
+
+}
+#feature .fe-box:hover {
+    width: 480px;
+    Height: 450PX;
+    box-shadow: 20px 20px 34px rgb(0 0 0);
+    border:#1a1a1a 2px solid;
+    border-radius: 10px;
+}
+
+#feature .fe-box img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    margin-top: 70px;
+    padding: 15px 15px;
+}
+
+#feature .fe-box h6 {
+    font-size: 20px;
+    color: #222;
+    font-weight: 600;
+    margin-top: 45px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    font-family: 'cesar font';
 }
