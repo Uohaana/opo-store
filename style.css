@@ -176,6 +176,8 @@ body {
     align-items: center;
     justify-content: center;
     TEXT-ALIGN: center;
+    padding-bottom: 240px;
+    border-bottom: 20px solid #222;
 }
 
 #feature-section h1 {
@@ -184,6 +186,7 @@ body {
     font-family: 'greek font';
     font-weight: 700;
     padding-bottom: 15px;
+    
 }
 
 #feature-header  {
@@ -206,6 +209,7 @@ body {
     align-items: center;
     gap: 30px;
     padding: 40px 80px;
+    
 }
 
 #feature h1 {
@@ -256,4 +260,93 @@ body {
     padding-bottom: 15px;
     padding-top: 15px;
     font-family: 'cesar font';
+}
+
+#p1 {
+    text-align: center;
+
+}
+
+.pro{
+    WIDTH: 350px;
+    height: 450px;
+    padding: 10px 12px;
+    border: 2px solid #898d8d;
+    border-radius: 10px;
+    background-color: white ;
+    cursor: pointer;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    border-radius: 25px;
+}
+
+.pro:hover {
+    box-shadow: 20px 20px 34px rgb(0 0 0);
+    border:#aaacac 2px solid;
+    border-radius: 25px;
+    
+}
+
+.pro img {
+    width: 300px;
+    height: 320px;
+    object-fit: cover;
+    background-color: #dbdbeb;
+    border-radius: 25px;
+
+}
+.des{
+    justify-content: center;
+}
+
+.des1{
+    justify-content: center;
+    display:flex;
+    padding: 15px 15px;
+}
+
+.span-pro{
+    padding-left : 30px;
+    padding-right : 50px;
+    font-weight: 900 ;
+    justify-content: space-evenly;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+}
+
+.product-class{
+    padding-top: 10px;
+    border: 2px;
+    color: white;
+    border-color: #1a1a1a;
+    background-color: #088178;
+    width: 140px;
+    height: 40px;
+    border-radius: 2px;
+    margin-right: 10px;
+}
+
+.des1 span {
+    padding: 15px;
+    
+}
+
+.des2{
+    justify-content: center;
+    display:flex;
+    padding-top:  5px;
+    margin-bottom: 40px;
+
+}
+
+
+
+.section-title {
+    font-size: 56px;
+    color: #1a1a1a;
+    font-weight: 600;
+    padding-bottom: 15px;
+    font-family: 'greek font';
 }
