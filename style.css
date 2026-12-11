@@ -264,8 +264,20 @@ body {
 
 #p1 {
     text-align: center;
+    
 
 }
+
+.p2{
+    justify-content: space-between;
+    display: flex;
+}
+
+.p1 p{
+    padding:300px;
+    margin: 300px;
+}
+
 
 .pro{
     WIDTH: 350px;
@@ -306,13 +318,13 @@ body {
 }
 
 .span-pro{
-    padding-left : 30px;
+    padding-left : 20px;
     padding-right : 50px;
     font-weight: 900 ;
     justify-content: space-evenly;
     display: flex;
     flex-direction: row;
-    align-items: center;
+    align-items: center; 
     
 }
 
@@ -327,7 +339,6 @@ body {
     border-radius: 2px;
     margin-right: 10px;
 }
-
 .des1 span {
     padding: 15px;
     
@@ -350,3 +361,9 @@ body {
     padding-bottom: 15px;
     font-family: 'greek font';
 }
+
+
+.star{
+    margin-left: 50px;
+}
+
