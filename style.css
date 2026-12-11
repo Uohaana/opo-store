@@ -53,6 +53,7 @@ p {
 
 .section-p1 {
     padding: 40px 80px;
+    
 }
 
 .section-m1 {
@@ -264,7 +265,8 @@ body {
 
 #p1 {
     text-align: center;
-    
+    border-bottom: 20px solid #222;
+    height: 1080px;
 
 }
 
@@ -273,15 +275,14 @@ body {
     display: flex;
 }
 
-.p1 p{
-    padding:300px;
-    margin: 300px;
+#p1 p{
+    margin-bottom: 80px;
 }
 
 
 .pro{
-    WIDTH: 350px;
-    height: 450px;
+    WIDTH: 380px;
+    height: 480px;
     padding: 10px 12px;
     border: 2px solid #898d8d;
     border-radius: 10px;
