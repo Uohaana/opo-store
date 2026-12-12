@@ -10,11 +10,11 @@ I used basic frontend skills and languages (html,css,js,etc..).
 ## What can you use it for ?
 You can just browse the website on <a href ="opo-store.vercel.app">opo-store</a> or since this is a good example to start coding with you can dive head first in to it to make it your own!!!
 
-## visuals 
+## Visuals 
 <img width="960" height="720" alt="logo" src="https://github.com/Uohaana/opo-store/blob/main/assets/hero-hero-shown.png" />
 the site is minmal,premuim and greek methology influenced style and
 
-### the main colors are:
+### The main colors are:
     1.black (#000000)
     2.white (#FFFFFF)
     3.Eerie Black(#1a1a1a)
@@ -22,7 +22,7 @@ the site is minmal,premuim and greek methology influenced style and
     5.dark teal(#088178)
     6.very pale lavender (#E3E6F3)
 
-## THe pages of the site
+## The pages of the site
     1.The home page
     2.the shop page
     3.contact us page
