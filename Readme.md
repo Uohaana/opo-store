@@ -15,12 +15,12 @@ You can just browse the website on <a href ="opo-store.vercel.app">opo-store</a>
 the site is minmal,premuim and greek methology influenced style and the main colors are black (#000000), white (#FFFFFF),Eerie Black(#1a1a1a), dark charcoal gray(#222),dark teal(#088178) and very pale lavender (#E3E6F3).
 
 ## THe pages of the site
--The home page
--the shop page
--contact us page
--the blog page
--your cart page
--checkout page 
+**The home page
+**the shop page
+**contact us page
+**the blog page
+**your cart page
+**checkout page 
 
 
 ## Found a bug ?
