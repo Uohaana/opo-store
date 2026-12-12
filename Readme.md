@@ -12,7 +12,9 @@ You can just browse the website on <a href ="opo-store.vercel.app">opo-store</a>
 
 ## visuals 
 <img width="960" height="720" alt="logo" src="https://github.com/Uohaana/opo-store/blob/main/assets/hero-hero-shown.png" />
-the site is minmal,premuim and greek methology influenced style and the main colors are:
+the site is minmal,premuim and greek methology influenced style and
+
+### the main colors are:
     1.black (#000000)
     2.white (#FFFFFF)
     3.Eerie Black(#1a1a1a)
