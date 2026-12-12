@@ -8,7 +8,7 @@ This is a demo site of a  local fitness store called opo.
 I used basic frontend skills and languages (html,css,js,etc..).
 
 ## What can you use it for ?
-You can just browse the web site or scince this is a good example to start coding with you can dive head first in to it to make it your own!!!
+You can just browse the website on <a href ="opo-store.vercel.app">opo-store</a> or since this is a good example to start coding with you can dive head first in to it to make it your own!!!
 
 ## visuals 
 <img width="960" height="720" alt="logo" src="github.com/Uohaana/opo-store/blob/main/assets/hero-preview.png" />
