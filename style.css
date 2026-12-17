@@ -271,89 +271,110 @@ body {
 }
 
 .p2{
-    justify-content: space-between;
+    justify-content: space-evenly;
     display: flex;
+
+    width: 100%;  /* Evaluates to 300px */
+    height: 100%;/* Evaluates to 320px */
+    
+
 }
 
+.p3{
+    justify-content: space-evenly;
+    display: flex;
+}
 #p1 p{
     margin-bottom: 80px;
 }
 
 
-.pro{
-    WIDTH: 380px;
-    height: 480px;
-    padding: 10px 12px;
-    border: 2px solid #898d8d;
-    border-radius: 10px;
-    background-color: white ;
+.card {
+    position: relative;
+
+    box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
     cursor: pointer;
-    transform: translateY(-10px);
-    transition: all 0.3s ease;
-    border-radius: 25px;
-}
-
-.pro:hover {
-    box-shadow: 20px 20px 34px rgb(0 0 0);
-    border:#aaacac 2px solid;
-    border-radius: 25px;
-    
-}
-
-.pro img {
-    width: 300px;
-    height: 320px;
-    object-fit: cover;
-    background-color: #dbdbeb;
-    border-radius: 25px;
-
-}
-.des{
-    justify-content: center;
-}
-
-.des1{
-    justify-content: center;
-    display:flex;
-    padding: 15px 15px;
-}
-
-.span-pro{
-    padding-left : 20px;
-    padding-right : 50px;
-    font-weight: 900 ;
-    justify-content: space-evenly;
+    transition: all 120ms;
     display: flex;
-    flex-direction: row;
-    align-items: center; 
-    
-}
-
-.product-class{
-    padding-top: 10px;
-    border: 2px;
-    color: white;
-    border-color: #1a1a1a;
-    background-color: #088178;
-    width: 140px;
-    height: 40px;
-    border-radius: 2px;
-    margin-right: 10px;
-}
-.des1 span {
-    padding: 15px;
-    
-}
-
-.des2{
+    align-items: center;
     justify-content: center;
-    display:flex;
-    padding-top:  5px;
-    margin-bottom: 40px;
+    background: #fff;
+    padding: 0.5em;
+    padding-bottom: 3.4em;
+    margin: 40px;
+    width: 20%;  
+    min-width: 400px;
+    height: 60%; /* Evaluates to 320px */
 
 }
 
+.card::after {
+    content: "Add to Cart";
+    padding-top: 1.25em;
+    padding-left: 1.25em;
+    position: absolute;
+    left: 0;
+    bottom: -60px;
+    background: #088178;
+    color: #fff;
+    height: 2.5em;
+    min-width: 350px;
+    width: 95%;
+    transition: all 80ms;
+    font-weight: 600;
+    text-transform: uppercase;
+    opacity: 0;
+}
+.p-img{
+    min-width: 330px;
+    width: 90% ;
+    height: 65%;
 
+}
+.card .title {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9em;
+    position: absolute;
+    left: 0.625em;
+    bottom: 1.875em;
+    font-weight: 400;
+    color: #000;
+}
+
+.card .price {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 0.9em;
+    position: absolute;
+    left: 0.625em;
+    bottom: 0.625em;
+    color: #000;
+}
+
+.card:hover::after {
+    bottom: 0;
+    opacity: 1;
+}
+
+.card:active {
+    transform: scale(0.98);
+}
+
+.card:active::after {
+    content: "Added !";
+    height: 3.125em;
+}
+
+.text {
+    max-width: 55px;
+}
+
+.pro-image {
+    background: rgb(241, 241, 241);
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;
+}
 
 .section-title {
     font-size: 56px;
@@ -363,8 +384,32 @@ body {
     font-family: 'greek font';
 }
 
+#product-page-image{
+    position: relative;
+    width: 11.875em;
+    height: 16.5em;
+    box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: all 120ms;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
 
-.star{
-    margin-left: 50px;
+    width: 25%;  
+    min-width: 400px;
+    height: 80%; 
 }
+
+.big-column{
+    width: 25%;  
+    background-image: url(assets/big\ \ column.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 80%; 
+}
+
+
+
 
