@@ -36,5 +36,8 @@ the site is minmal,premuim and greek methology influenced style and
 ## Found a bug ?
 if you find a bug , you can contact me on yohananashaat@gmail.com
 
+## Want to contact me ?
+if you want to contact me you can contact me on  yohananashaat@gmail.com or <a href ="uu-portfolio.vercel.app">my portfolio</a>
+
 ## warnning
 this is _**NOT**_ a real commercial working webstore it is just a demo to demonstrate my work.
