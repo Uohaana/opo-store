@@ -23,12 +23,14 @@ the site is minmal,premuim and greek methology influenced style and
     6.very pale lavender (#E3E6F3)
 
 ## The pages of the site
-    1.The home page
-    2.the shop page
-    3.contact us page
-    4.the blog page
-    5.your cart page
-    6.checkout page 
+    1.Home page
+    2.The shop page
+    3.Contact us page
+    4.FAQ page
+    5.Your cart page
+    6.Checkout page
+    7.Product page
+    8.Support pages
 
 
 ## Found a bug ?
