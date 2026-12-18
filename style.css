@@ -901,3 +901,30 @@ body {
 }
 
 
+.product-page{
+    display: flex;
+    justify-content: space-between;
+}
+
+.product-page-image{
+    border: 10px solid #1a1a1a;
+    padding: 70px;
+    border-radius: 25px;
+    margin-top: 100px;
+    margin-left: 100px;
+    background-color: #fff
+}
+
+.product-page-info{
+    padding-left: 180px;
+    padding-top:  200px;
+    padding-right: 640px;
+    
+}
+
+.product-page-info h1{
+    font-family: "Greek font";
+    font-size: 68px;
+    padding-bottom: 50px;
+
+}
