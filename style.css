@@ -1,7 +1,7 @@
 /*-------------------------------------------------- common styles -----------------------------------------*/
 
 
-:root{
+.body{
     --background-color: #E3E6F3;
     --header-color: #222;
     --main-color: #088178;
@@ -9,23 +9,28 @@
     --side-color:#1a1a1a;
     --shadow-color: black;
     --card-background:  #fff;
-    --text-color:#000;
+    --text-color:   #1a1a1a;
+    --feature-background:#ebd2b3;
     --FOOTER-FIRST: #999999;
     --FOOTER-SECOND:  #333333;
+    --border:   #222 ;
+
 }
 
 
 .darkmode{
-    --background-color: #222;;
-    --header-color: #E3E6F3;
+    --background-color: #101820;
+    --header-color: #E8E5F0;
     --main-color: #088178;
     --second: #465b52;
-    --side-color:#1a1a1a;
+    --side-color:#E8E5F0;
     --shadow-color: white;
     --card-background:  #fff;
-    --text-color:#000;
+    --feature-background:#D9A566;
+    --text-color:   #fff;
     --FOOTER-FIRST: #999999;
     --FOOTER-SECOND:    #333333;
+    --border:   #fff ;
 }
 
 
@@ -276,6 +281,7 @@ body {
     background-repeat: no-repeat;
     border:var(--side-color) 2px solid;
     border-radius: 10px;
+    background-color: var(--feature-background)
 
 }
 #feature .fe-box:hover {
@@ -451,7 +457,6 @@ body {
     align-items: center;
     justify-content: center;
     background: fff;
-
     width: 25%;  
     min-width: 400px;
     height: 80%; 
@@ -936,7 +941,7 @@ body {
 }
 
 .product-page-image{
-    border: 10px solid var(--side-color);
+    border: 10px solid #222;
     padding: 70px;
     border-radius: 25px;
     margin-top: 100px;
@@ -954,4 +959,93 @@ body {
     font-family: "Greek font";
     font-size: 68px;
     padding-bottom: 50px;
+}
+
+.product-page-info h3{
+    color: var(--text-color);
+    font-size: 35px;
+    font-family: "cesar font";
+}
+
+.product-page-info button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 22px 20px 22px;
+    box-shadow: rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    background-color: #e8e8e8;
+    border-color: #ffe2e2;
+    border-style: solid;
+    border-width: 9px;
+    border-radius: 35px;
+    transition: transform 400ms cubic-bezier(.68,-0.55,.27,2.5), 
+    border-color 400ms ease-in-out,
+    background-color 400ms ease-in-out;
+    word-spacing: -2px;
+}
+
+@keyframes movingBorders {
+    0% {
+    border-color: #fce4e4;
+    }
+
+    50% {
+    border-color: #ffd8d8;
+    }
+
+    90% {
+    border-color: #fce4e4;
+    }
+}
+
+.product-page-info button:hover {
+    background-color: #eee;
+    transform: scale(105%);
+    animation: movingBorders 3s infinite;
+}
+
+.filled,
+.empty {
+    fill: rgb(255, 110, 110);
+    transition: opacity 100ms ease-in-out;
+}
+
+.filled {
+    position: absolute;
+    opacity: 0;
+}
+
+@keyframes beatingHeart {
+    0% {
+    transform: scale(1);
+    }
+
+    15% {
+    transform: scale(1.15);
+    }
+
+    30% {
+    transform: scale(1);
+    }
+
+    45% {
+    transform: scale(1.15);
+    }
+
+    60% {
+    transform: scale(1);
+    }
+}
+
+.product-page-info button:hover .empty {
+    opacity: 0;
+}
+
+.product-page-info button:hover .filled {
+    opacity: 1;
+    animation: beatingHeart 1.2s infinite;
+}
+
+#product-page-body{
+    background-color: var(--background-color);
 }
