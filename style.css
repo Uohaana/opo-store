@@ -967,85 +967,127 @@ body {
     font-family: "cesar font";
 }
 
-.product-page-info button {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px 22px 20px 22px;
-    box-shadow: rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
-    background-color: #e8e8e8;
-    border-color: #ffe2e2;
-    border-style: solid;
-    border-width: 9px;
-    border-radius: 35px;
-    transition: transform 400ms cubic-bezier(.68,-0.55,.27,2.5), 
-    border-color 400ms ease-in-out,
-    background-color 400ms ease-in-out;
-    word-spacing: -2px;
+#product-page-body{
+    background-color: var(--background-color);
 }
 
-@keyframes movingBorders {
+/*--------------loveButton--------------*/
+.love-btn{
+    margin: 40px;
+    
+}
+.container {
+    background-color: rgb(36, 36, 36);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 15px 10px 10px;
+    cursor: pointer;
+    user-select: none;
+    box-shadow: rgba(46, 46, 46, 0.2) 0px 8px 24px;
+    color: rgb(255, 255, 255);
+}
+
+#favorite {
+    display: none;
+}
+
+#favorite:checked + .container svg {
+    fill: hsl(0deg 100% 50%);
+    stroke: hsl(0deg 100% 50%);
+    animation: heartButton 1s;
+}
+
+@keyframes heartButton {
     0% {
-    border-color: #fce4e4;
+    transform: scale(1);
+    }
+
+    25% {
+    transform: scale(1.3);
     }
 
     50% {
-    border-color: #ffd8d8;
-    }
-
-    90% {
-    border-color: #fce4e4;
-    }
-}
-
-.product-page-info button:hover {
-    background-color: #eee;
-    transform: scale(105%);
-    animation: movingBorders 3s infinite;
-}
-
-.filled,
-.empty {
-    fill: rgb(255, 110, 110);
-    transition: opacity 100ms ease-in-out;
-}
-
-.filled {
-    position: absolute;
-    opacity: 0;
-}
-
-@keyframes beatingHeart {
-    0% {
     transform: scale(1);
     }
 
-    15% {
-    transform: scale(1.15);
+    75% {
+    transform: scale(1.3);
     }
 
-    30% {
-    transform: scale(1);
-    }
-
-    45% {
-    transform: scale(1.15);
-    }
-
-    60% {
+    100% {
     transform: scale(1);
     }
 }
 
-.product-page-info button:hover .empty {
-    opacity: 0;
+#favorite + .container .action {
+    position: relative;
+    overflow: hidden;
+    display: grid;
 }
 
-.product-page-info button:hover .filled {
+#favorite + .container .action span {
+    grid-column-start: 1;
+    grid-column-end: 1;
+    grid-row-start: 1;
+    grid-row-end: 1;
+    transition: all 0.5s;
+}
+
+#favorite + .container .action span.option-1 {
+    transform: translate(0px, 0%);
     opacity: 1;
-    animation: beatingHeart 1.2s infinite;
 }
 
-#product-page-body{
-    background-color: var(--background-color);
+#favorite:checked + .container .action span.option-1 {
+    transform: translate(0px, -100%);
+    opacity: 0;
+}
+
+#favorite + .container .action span.option-2 {
+    transform: translate(0px, 100%);
+    opacity: 0;
+}
+
+#favorite:checked + .container .action span.option-2 {
+    transform: translate(0px, 0%);
+    opacity: 1;
+}
+
+.add-to-cart-btn{
+    color: #088178;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 2px solid #088178;
+    padding: 10px 20px;
+    font-size: 17px;
+    cursor: pointer;
+    font-weight: bold;
+    background: transparent;
+    position: relative;
+    transition: all 1s;
+    overflow: hidden;
+    height:100px;
+    width: 400px;
+}
+
+.add-to-cart-btn:hover{
+    color: white;
+}
+
+.add-to-cart-btn::before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 0%;
+    top: 0;
+    left: -40px;
+    transform: skewX(45deg);
+    background-color: #088178;
+    z-index: -1;
+    transition: all 1s;
+}
+
+.add-to-cart-btn:hover::before {
+    width: 160%;
 }
