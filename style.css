@@ -1,7 +1,7 @@
 /*-------------------------------------------------- common styles -----------------------------------------*/
 
 
-.body{
+:root{
     --background-color: #E3E6F3;
     --header-color: #222;
     --main-color: #088178;
@@ -17,6 +17,10 @@
 
 }
 
+body {
+    width: 100%;
+    background-color: var(--background-color);
+}
 
 .darkmode{
     --background-color: #101820;
@@ -161,6 +165,10 @@ body {
     position: absolute;
     bottom: -4px;
     left: 20px;
+}
+
+.cartIcon{
+
 }
 /*--------------------------------------------------------------------home page--------------------------------------------------------------------*/
 
@@ -952,7 +960,10 @@ body {
 .product-page-info{
     padding-left: 180px;
     padding-top:  200px;
-    padding-right: 640px;
+    padding-right: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
 .product-page-info h1{
@@ -965,6 +976,7 @@ body {
     color: var(--text-color);
     font-size: 35px;
     font-family: "cesar font";
+    padding-bottom: 50px;
 }
 
 #product-page-body{
@@ -973,8 +985,7 @@ body {
 
 /*--------------loveButton--------------*/
 .love-btn{
-    margin: 40px;
-    
+    margin: 40px 0 15px 0;
 }
 .container {
     background-color: rgb(36, 36, 36);
@@ -1054,40 +1065,248 @@ body {
     opacity: 1;
 }
 
-.add-to-cart-btn{
-    color: #088178;
-    text-transform: uppercase;
-    text-decoration: none;
-    border: 2px solid #088178;
-    padding: 10px 20px;
-    font-size: 17px;
-    cursor: pointer;
-    font-weight: bold;
-    background: transparent;
+
+
+.cart-btn {
     position: relative;
-    transition: all 1s;
-    overflow: hidden;
-    height:100px;
-    width: 400px;
+    border: none;
+    background: transparent;
+    color: #088178;
+    font-size: 25px;
+    cursor: pointer;
+    padding: 12px;
+    margin-bottom: 15px;
 }
 
-.add-to-cart-btn:hover{
-    color: white;
+.cart-btn i {
+    display: inline-block;
+    transition: transform 0.3s ease;
 }
 
-.add-to-cart-btn::before {
-    content: "";
+.cart-btn.animate i {
+    animation: cartBounce 0.6s ease;
+}
+
+.cart-count {
     position: absolute;
-    height: 100%;
-    width: 0%;
     top: 0;
-    left: -40px;
-    transform: skewX(45deg);
-    background-color: #088178;
-    z-index: -1;
-    transition: all 1s;
+    right: 0;
+    background: #088178;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: scale(0);
 }
 
-.add-to-cart-btn:hover::before {
-    width: 160%;
+.cart-btn.animate .cart-count {
+    animation: badgePop 0.4s ease forwards;
+}
+
+@keyframes cartBounce {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+    40% {
+        transform: translateY(-10px) scale(1.15);
+    }
+    70% {
+        transform: translateY(3px) scale(0.95);
+    }
+}
+
+@keyframes badgePop {
+    0% {
+        transform: scale(0);
+    }
+    70% {
+        transform: scale(1.3);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+
+.radio {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.radio > input {
+  position: absolute;
+  appearance: none;
+}
+
+.radio > label {
+  cursor: pointer;
+  font-size: 30px;
+  position: relative;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.radio > label > svg {
+  fill: #666;
+  transition: fill 0.3s ease;
+}
+
+.radio > label::before,
+.radio > label::after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: #ff9e0b;
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(0);
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease;
+  animation: particle-explosion 1s ease-out;
+}
+
+.radio > label::before {
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+}
+
+.radio > label::after {
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+}
+
+.radio > label:hover::before,
+.radio > label:hover::after {
+  opacity: 1;
+  transform: translateX(-50%) scale(1.5);
+}
+
+.radio > label:hover {
+  transform: scale(1.2);
+  animation: pulse 0.6s infinite alternate;
+}
+
+/* Star glow and animation on hover */
+.radio > label:hover > svg {
+  fill: #ff9e0b;
+  filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
+  animation: shimmer 1s ease infinite alternate;
+}
+
+.radio > input:checked + label > svg {
+  fill: #ff9e0b;
+  filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
+  animation: pulse 0.8s infinite alternate;
+}
+
+.radio > input:checked + label ~ label > svg,
+.radio > input:checked + label > svg {
+  fill: #ff9e0b; /* Highlight the stars */
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes particle-explosion {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    filter: drop-shadow(0 0 10px rgba(255, 158, 11, 0.5));
+  }
+  100% {
+    filter: drop-shadow(0 0 20px rgba(255, 158, 11, 1));
+  }
+}
+
+.radio > input:checked + label:hover,
+.radio > input:checked + label:hover ~ label {
+  fill: #e58e09;
+}
+
+.radio > label:hover,
+.radio > label:hover ~ label {
+  fill: #ff9e0b;
+}
+
+.radio input:checked ~ label svg {
+  fill: #ffa723;
+}
+
+/* Product actions alignment */
+
+.product-actions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Favorite button */
+.product-actions .love-btn {
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+/* Cart button */
+.product-actions .cart-btn {
+    margin: 0;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Rating stars */
+.product-actions .radio {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    margin: 0;
+    height: 44px;
+}
+
+.product-actions .radio label {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+.product-actions .radio label svg {
+    display: block;
+    width: 23px;
+    height: 23px;
 }
