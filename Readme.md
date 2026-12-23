@@ -25,12 +25,11 @@ the site is minmal,premuim and greek methology influenced style and
 ## The pages of the site
     1.Home page
     2.The shop page
-    3.Contact us page
+    3.Support page
     4.FAQ page
     5.Your cart page
     6.Checkout page
     7.Product pages
-    8.Support page
 
 
 ## Found a bug ?
