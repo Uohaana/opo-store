@@ -27,9 +27,7 @@ the site is minmal,premuim and greek methology influenced style and
     2.The shop page
     3.Support page
     4.FAQ page
-    5.Your cart page
-    6.Checkout page
-    7.Product pages
+    5.Product pages
 
 
 ## Found a bug ?

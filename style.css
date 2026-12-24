@@ -361,7 +361,11 @@ body {
     margin: 40px;
     width: 20%;  
     min-width: 400px;
+    min-height: 600px;
+    height: 40%;
     height: 60%; 
+    margin: 80px;
+    margin-right: 140px;
 }
 
 .card:hover{
@@ -701,6 +705,8 @@ body {
     margin-top: 100px;
     margin-left: 100px;
     background-color: var(--card-background);
+    height: 800PX;
+    width: 800PX;
 }
 
 .price-div{
@@ -918,79 +924,79 @@ body {
 
 
 .radio {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
 }
 
 .radio > input {
-  position: absolute;
-  appearance: none;
+    position: absolute;
+    appearance: none;
 }
 
 .radio > label {
-  cursor: pointer;
-  font-size: 30px;
-  position: relative;
-  display: inline-block;
-  transition: transform 0.3s ease;
+    cursor: pointer;
+    font-size: 30px;
+    position: relative;
+    display: inline-block;
+    transition: transform 0.3s ease;
 }
 
 .radio > label > svg {
-  fill: #666;
-  transition: fill 0.3s ease;
+    fill: #666;
+    transition: fill 0.3s ease;
 }
 
 .radio > label::before,
 .radio > label::after {
-  content: "";
-  position: absolute;
-  width: 6px;
-  height: 6px;
-  background-color: #ff9e0b;
-  border-radius: 50%;
-  opacity: 0;
-  transform: scale(0);
-  transition:
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: #ff9e0b;
+    border-radius: 50%;
+    opacity: 0;
+    transform: scale(0);
+    transition:
     transform 0.4s ease,
     opacity 0.4s ease;
-  animation: particle-explosion 1s ease-out;
+    animation: particle-explosion 1s ease-out;
 }
 
 .radio > label::before {
-  top: -15px;
-  left: 50%;
-  transform: translateX(-50%) scale(0);
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%) scale(0);
 }
 
 .radio > label::after {
-  bottom: -15px;
-  left: 50%;
-  transform: translateX(-50%) scale(0);
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%) scale(0);
 }
 
 .radio > label:hover::before,
 .radio > label:hover::after {
-  opacity: 1;
-  transform: translateX(-50%) scale(1.5);
+    opacity: 1;
+    transform: translateX(-50%) scale(1.5);
 }
 
 .radio > label:hover {
-  transform: scale(1.2);
-  animation: pulse 0.6s infinite alternate;
+    transform: scale(1.2);
+    animation: pulse 0.6s infinite alternate;
 }
 
 /* Star glow and animation on hover */
 .radio > label:hover > svg {
-  fill: #ff9e0b;
-  filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
-  animation: shimmer 1s ease infinite alternate;
+    fill: #ff9e0b;
+    filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
+    animation: shimmer 1s ease infinite alternate;
 }
 
 .radio > input:checked + label > svg {
-  fill: #ff9e0b;
-  filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
-  animation: pulse 0.8s infinite alternate;
+    fill: #ff9e0b;
+    filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
+    animation: pulse 0.8s infinite alternate;
 }
 
 .radio > input:checked + label ~ label > svg,
@@ -999,50 +1005,50 @@ body {
 }
 
 @keyframes pulse {
-  0% {
+    0% {
     transform: scale(1);
-  }
-  100% {
+    }
+    100% {
     transform: scale(1.1);
-  }
+    }
 }
 
 @keyframes particle-explosion {
-  0% {
+    0% {
     opacity: 0;
     transform: scale(0.5);
-  }
-  50% {
+    }
+    50% {
     opacity: 1;
     transform: scale(1.2);
-  }
-  100% {
+    }
+    100% {
     opacity: 0;
     transform: scale(0.5);
-  }
+    }
 }
 
 @keyframes shimmer {
-  0% {
+    0% {
     filter: drop-shadow(0 0 10px rgba(255, 158, 11, 0.5));
-  }
-  100% {
+    }
+    100% {
     filter: drop-shadow(0 0 20px rgba(255, 158, 11, 1));
-  }
+    }
 }
 
 .radio > input:checked + label:hover,
 .radio > input:checked + label:hover ~ label {
-  fill: #e58e09;
+    fill: #e58e09;
 }
 
 .radio > label:hover,
 .radio > label:hover ~ label {
-  fill: #ff9e0b;
+    fill: #ff9e0b;
 }
 
 .radio input:checked ~ label svg {
-  fill: #ffa723;
+    fill: #ffa723;
 }
 
 /* Product actions alignment */
@@ -1136,33 +1142,39 @@ body {
     margin-bottom: 80px;
 }
 
+.title-about{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 100px;
+}
+
 /*---------me card------*/
 .maker-main {
-  display: grid;
-  place-items: center;
-  width: 490px;
-  height: 654px;
-  margin: 30px auto 94px;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    display: grid;
+    place-items: center;
+    width: 490px;
+    height: 654px;
+    margin: 30px auto 94px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 .maker-card {
-  width: 490px;
-  height: 654px;
-  background: #FAF1F6;
-  padding: 2rem 1.5rem;
-  transition: box-shadow .3s ease, transform .2s ease;
-  display: flex;
-  flex-direction: column;
-  border-radius: 25px ;
-  position: absolute;
+    width: 490px;
+    height: 654px;
+    background: #FAF1F6;
+    padding: 2rem 1.5rem;
+    transition: box-shadow .3s ease, transform .2s ease;
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px ;
+    position: absolute;
 }
 
 .maker-info {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .maker-avatar {
@@ -1178,146 +1190,194 @@ body {
     color:var(--main-color);
 }
 .maker-avatar img {
-  width: 100%;
-  height: 100%;
-  border-radius: 50%;
-  object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 .maker-social {
-  display: flex;
-  justify-content: space-around;
-  width: 290px;
-  margin-top: 10%;
-  text-align: center;
+    display: flex;
+    justify-content: space-around;
+    width: 290px;
+    margin-top: 10%;
+    text-align: center;
 }
 
 .maker-social-icon {
-  list-style: none;
-  color: #088178;
-  font-size: 0.5em;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+    list-style: none;
+    color: #088178;
+    font-size: 0.5em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .maker-social-icon a {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: inherit;
-  text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: inherit;
+    text-decoration: none;
 }
 
 .maker-social-icon svg {
-  display: block;
-  height: 40px;
-  width: 40px;
-  fill: #088178;
-  cursor: pointer;
+    display: block;
+    height: 40px;
+    width: 40px;
+    fill: #088178;
+    cursor: pointer;
 }
 
 .maker-title {
-  color: #088178;
-  font-size: 1.3em;
-  font-weight: 600;
-  line-height: 2rem;
-  margin-top: 5px;
-  white-space: nowrap;
+    color: #088178;
+    font-size: 1.3em;
+    font-weight: 600;
+    line-height: 2rem;
+    margin-top: 5px;
+    white-space: nowrap;
 }
 
 .maker-subtitle {
-  color: #7e93a0;
-  font-size: 1.0em;
+    color: #7e93a0;
+    font-size: 1.0em;
 }
 
 .maker-address-icon {
-  fill: #088178;
-  height: 350px;
-  width: 300px;
-  list-style: none;
-  justify-content: space-around;
+    fill: #088178;
+    height: 350px;
+    width: 300px;
+    list-style: none;
+    justify-content: space-around;
 }
 
 .maker-address-title {
-  color: #088178;
-  font-size: 1.0em;
-  font-weight: 600;
-  list-style: none;
+    color: #088178;
+    font-size: 1.0em;
+    font-weight: 600;
+    list-style: none;
 }
 
 .maker-address {
-  color: #859ba8;
-  font-size: 0.8em;
-  list-style: none;
-  padding-left: 40px;
+    color: #859ba8;
+    font-size: 0.8em;
+    list-style: none;
+    padding-left: 40px;
 }
 
 .maker-contact-title {
-  color: #088178;
-  font-size: 1.5em;
-  font-weight: 600;
-  margin-top: 45%;
-  padding-bottom: 5px;
+    color: #088178;
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-top: 45%;
+    padding-bottom: 5px;
 }
 
 .maker-contact {
-  color: #859ba8;
-  font-size: 0.8em;
+    color: #859ba8;
+    font-size: 0.8em;
 }
 
 .maker-contact-item {
-  list-style: none;
-  display: flex;
-  align-items: center;
+    list-style: none;
+    display: flex;
+    align-items: center;
 }
 
 .maker-contact-item a {
-  color: inherit;
-  text-decoration: none;
+    color: inherit;
+    text-decoration: none;
 }
 
 .maker-contact-item svg {
-  display: block;
-  height: 18px;
-  width: 18px;
-  fill: #088178;
-  padding-right: 5px;
+    display: block;
+    height: 18px;
+    width: 18px;
+    fill: #088178;
+    padding-right: 5px;
 }
 
 .maker-card:hover {
-  box-shadow: 0 10px 50px #23232333;
+    box-shadow: 0 10px 50px #23232333;
 }
 
 .maker-card:hover .maker-info {
-  transform: translateY(-5%);
+    transform: translateY(-5%);
 }
 
 .maker-avatar:hover {
-  transform: scale(1.1);
+    transform: scale(1.1);
 }
 
 #maker-cs1:hover {
-  transform: scale(2.0);
+    transform: scale(2.0);
 }
 
 #maker-cs2:hover {
-  transform: scale(2.0);
+    transform: scale(2.0);
 }
 
 #maker-cs3:hover {
-  transform: scale(2.0);
+    transform: scale(2.0);
 }
 
 .maker-main:hover #maker-c1 {
-  transform: translateX(0px);
+    transform: translateX(0px);
 }
 
 .maker-main:hover #maker-c2 {
-  transform: translateX(600px);
+    transform: translateX(600px);
 }
 
 .maker-main:hover #maker-c3 {
-  transform: translateX(-600px);
+    transform: translateX(-600px);
 }
 
+/*------------------------------------------------------------------shop page-----------------------------------------------------*/
+
+.card-link{
+    width: 20%;  
+    min-width: 600px;
+    height: 60%; 
+}
+
+.card- {
+    position: relative;
+    cursor: pointer;
+    transition: all 120ms;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--card-background);
+    padding: 0.5em;
+    padding-bottom: 3.4em;
+    margin: 40px;
+    width: 20%;  
+    min-width: 400px;
+    height: 60%; 
+}
+
+.card-:hover{
+    box-shadow: 0px 1px 13px var(--shadow-color);
+    width: 60%;
+    height:60%;
+    box-shadow: 20px 20px 34px var(--shadow-color);
+}
+.card-::after {
+    content: "Into product page";
+    padding-top: 1.25em;
+    padding-left: 1.25em;
+    position: absolute;
+    left: 0;
+    bottom: -60px;
+    background: var(--main-color);
+    color: var(--card-background);
+    height: 2.5em;
+    min-width: 350px;
+    width: 95%;
+    transition: all 80ms;
+    font-weight: 600;
+    text-transform: uppercase;
+    opacity: 0;
+    box-shadow: 0px 1px 13px var(--shadow-color);
+}
