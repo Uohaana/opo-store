@@ -2,7 +2,7 @@
 <img width="128" height="128" alt="logo" src="https://github.com/user-attachments/assets/bda12965-64cd-4be4-b536-6d5c1d16c9a4" />
 
 ## What is this website ?
-This is a demo site of a  local fitness store called opo.
+This is a demo site of a  local fitness store called opo ,This is the first site I make with no ai except for some assets
 
 ## How did I make this site ?
 I used basic frontend skills and languages (html,css,js,etc..).
