@@ -11,7 +11,7 @@ I used basic frontend skills and languages (html,css,js,etc..).
 You can just browse the website on [opo-store](https://opo-store.vercel.app) or since this is a good example to start coding with you can dive head first in to it to make it your own!!!
 
 ## Visuals 
-<img width="960" height="720" alt="logo" src="https://github.com/Uohaana/opo-store/blob/main/assets/hero-hero-shown.png" />
+![Opo Store homepage hero](assets/hero-hero-shown.png)
 the site is minmal,premuim and greek methology influenced style and
 
 ### The main colors are:
