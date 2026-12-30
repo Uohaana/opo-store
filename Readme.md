@@ -35,6 +35,9 @@ if you find a bug , you can contact me on yohananashaat@gmail.com
 ## Want to contact me ?
 if you want to contact me you can contact me on  yohananashaat@gmail.com or 
 Check out [my portfolio](https://uu-portfolio.vercel.app) for more details.
+
+## notes
+I did not finish the check out and cart pages yet (if you see this message then i did not make them yet)
 ## warnning
 this is _**NOT**_ a real commercial working webstore it is just a demo to demonstrate my work.
 
