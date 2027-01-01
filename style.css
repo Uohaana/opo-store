@@ -171,8 +171,9 @@ body {
     background-image: url('assets/hero.png');
     height: 90vh;
     WIDTH: 100%;;
-    background-position: top 0% right 10%;
-    background-size: cover;
+    background-position: right center;
+    background-size: contain;
+    background-repeat: no-repeat;
     padding : 0 80px;
     display: flex;
     flex-direction: column;

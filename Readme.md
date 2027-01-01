@@ -2,8 +2,7 @@
 <img width="128" height="128" alt="logo" src="https://github.com/user-attachments/assets/bda12965-64cd-4be4-b536-6d5c1d16c9a4" />
 
 ## What is this website ?
-This is a demo site of a  local fitness store called opo.
-
+This is a demo site of a  local fitness store called opo ,This is the first site I make with no ai 
 ## How did I make this site ?
 I used basic frontend skills and languages (html,css,js,etc..).
 
@@ -11,7 +10,7 @@ I used basic frontend skills and languages (html,css,js,etc..).
 You can just browse the website on [opo-store](https://opo-store.vercel.app) or since this is a good example to start coding with you can dive head first in to it to make it your own!!!
 
 ## Visuals 
-<img width="960" height="720" alt="logo" src="https://github.com/Uohaana/opo-store/blob/main/assets/hero-hero-shown.png" />
+![Opo Store homepage hero](assets/hero-hero-shown.png)
 the site is minmal,premuim and greek methology influenced style and
 
 ### The main colors are:
@@ -36,6 +35,9 @@ if you find a bug , you can contact me on yohananashaat@gmail.com
 ## Want to contact me ?
 if you want to contact me you can contact me on  yohananashaat@gmail.com or 
 Check out [my portfolio](https://uu-portfolio.vercel.app) for more details.
+
+## notes
+I did not finish the check out and cart pages yet (if you see this message then i did not make them yet)
 ## warnning
 this is _**NOT**_ a real commercial working webstore it is just a demo to demonstrate my work.
 
